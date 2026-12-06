@@ -1,0 +1,17 @@
+{
+  "name": "coaching-masterclass-v5",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx Masterclass out/masterclass.mp4 --codec=h264 --concurrency=2",
+    "prerender": "node scripts/check-assets.cjs",
+    "prestudio": "node scripts/check-assets.cjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.272",
+    "remotion": "4.0.272",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

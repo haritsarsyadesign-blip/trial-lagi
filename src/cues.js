@@ -1,0 +1,26 @@
+// Descript SRT phrase boundaries; shorter in-cue display boundaries are editorial estimates.
+export const cues = [
+[.352,1.528,'Welcome to the masterclass.','MASTERCLASS'],
+[1.558,3.48,'This masterclass is all about how to build',''],
+[3.48,5.05,'a successful coaching practice,','Successful coaching practice'],
+[5.05,7.069,"and I’m really excited to be sharing it with you.",''],
+[7.294,8.65,'My name is Eric Edmonds,','Eric Edmonds'],
+[8.65,10.237,"I’ll be your host, and here’s why I’m excited.",''],
+[10.681,12.18,"Because if you’re here right now, it means that",''],
+[12.18,13.9,"you’re curious or intrigued about either",'Curious or intrigued'],
+[13.9,15.88,'growing your existing coaching practice','Growing your practice'],
+[15.88,16.929,'or starting','Starting'],
+[16.93,18.305,'one, and that tells me something.',''],
+[18.352,20.45,'It tells me that you and I have something in common,','Something in common'],
+[20.45,21.793,'and that is that you like to',''],
+[21.793,22.65,'help people,','Help people'],
+[22.65,23.83,'that you wanna help people have',''],
+[23.83,24.52,'better results,','Better results'],
+[24.52,25.113,'better performance,','Better performance'],
+[25.125,26.22,'maybe in their business,','Business'],
+[26.22,27.54,'maybe in their health and fitness,','Health & fitness'],
+[27.54,28.55,'maybe in their relationship','Relationship'],
+[28.55,29.482,'or in their parenting style.','Parenting'],
+[29.799,31.48,'Ultimately, what you wanna do is help people have',''],
+[31.48,33.37,'a better quality of life.','A better quality of life.']
+];
